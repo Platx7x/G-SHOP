@@ -1,0 +1,22 @@
+/* ธีมเรียบง่าย: ตัวหนังสืออ่านง่าย ระยะห่างโปร่ง สีกลางๆ */
+:root { --bg:#0f1115; --card:#171a21; --muted:#aab2c0; --fg:#ecf1f7; --accent:#4aa3ff; }
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,Segoe UI,Roboto,Arial}
+a{color:var(--accent);text-decoration:none}
+.container{max-width:1080px;margin:0 auto;padding:20px}
+.card{background:var(--card);border-radius:16px;padding:16px;box-shadow:0 4px 24px rgba(0,0,0,.3)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid #2a2f3b;cursor:pointer;background:#1f2430;color:#fff}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.input{width:100%;padding:10px 12px;border-radius:12px;border:1px solid #2a2f3b;background:#111520;color:#fff}
+.grid{display:grid;gap:16px}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.roulette-wrap{overflow:hidden;border-radius:14px;border:1px solid #2a2f3b;background:#10131a}
+.strip{display:flex;gap:8px;will-change:transform}
+.item{min-width:120px;background:#161a22;border:1px solid #2a2f3b;border-radius:12px;padding:8px;text-align:center}
+.item img{width:100%;height:80px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4))}
+.center-line{position:relative}
+.center-line:after{content:"";position:absolute;inset:auto 50% 0 50%;transform:translateX(-50%);top:0;width:2px;background:var(--accent)}
+.nav{display:flex;gap:12px;margin-bottom:16px}
+.nav a{padding:8px 12px;border-radius:10px;background:#151923}
+.form-row{display:flex;gap:8px}
+.small{font-size:.9em;color:var(--muted)}

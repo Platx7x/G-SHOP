@@ -1,0 +1,20 @@
+{
+  "name": "G9SHOP-Server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "argon2": "^0.40.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.10.2",
+    "morgan": "^1.10.0",
+    "path-to-regexp": "^6.2.2",
+    "sirv": "^2.0.4"
+  }
+}
